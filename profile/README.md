@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" alt="KVCR" width="180">
+<img src="https://avatars.githubusercontent.com/u/371426506" alt="KVCR" width="180">
 
 # KVCR
 

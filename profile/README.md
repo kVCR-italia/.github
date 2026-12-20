@@ -2,7 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/371426506" alt="KVCR" width="180">
 
-# KVCR
+# kVCR
 
 **Verbali digitali per il ritiro e la consegna dei veicoli**
 
